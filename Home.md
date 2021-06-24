@@ -1,1 +1,2 @@
-Welcome to the JZTREES wiki!
+### JZTREES Wiki
+
