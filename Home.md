@@ -53,22 +53,28 @@ JZT-LeafInstancer
 
 JZT-DetailGen
 
+JZT-CutterGen
+
 
 # MODIFIERS
 
 JZT-VOPWIND - Generates procedural wind to be applied to the skeleton of the tree
 
-JZT-WIREGEN - Prepares the Tree Skeleton for a wire simulation
+JZT-WIREPREP - Prepares the Tree Skeleton for a wire simulation
 
 JZT-ANIMCOMBINE - adds missing animation
 
 JZT-ANIMBLEND - Blends different animation together
 
-JZT-SKINNING - Applies skeleton animation to geometry
+JZT-SKINNING - Applies skeleton animation to geometry and leaves.
 
-JZT-FRACTURING - Fractures geometry and prepares constants for a bullet simulation.
+JZT-FRACTURING - Fractures geometry and prepares constants for bullet simulation.
 
 ## PRESETS
+
+JZT-Birchtree - example file of a Birchtree
+
+JZT-Pinetree - example file of a Pinetree
 
 JZT-WIRESIM - example file of how to setup a wire simulation with the skeleton.
 
