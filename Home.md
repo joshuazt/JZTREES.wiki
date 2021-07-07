@@ -19,21 +19,29 @@ Downloading JZTREES
 
 NOTE: It is not reccomended to put JZTREES in your home houdini folder.
 
-Adjusting the json file
+Installing JZTrees
+
+CLICK HERE for a video tutorial on how to install JZTrees
+
+or read the instructions below:
 
 In the JZTREES root there is a .json file which is used to point houdini towards where the toolkit is located.
 
-1) Open the .json file in a text editor and adjust the variable JZTREESPATH to match the location you have placed the toolkit.
+1) Open the .json file in a text editor and adjust the variable "JZTREES" to match the location you have placed the toolkit.
 
-E.g.
+E.g._ "JZTREES": "C:\Users\joshu\Documents\houdini_plugins\JZTREES",_
 
 2) Open you houdini home folder. E.g. /houdini18.5. Following create a 'packages' folder in this location.
 
-If you already have a packages folder skip this step.
+_If you already have a packages folder skip this step._
 
 3) copy the .json file into the 'packages' folder.
 
-4) To test the toolkit has installed correctly open houdini, go into a GEO node and try creating a JZTREE SOP. E.g JZT_Trunkgen.
+4) To test the toolkit has installed correctly open houdini, go into a GEO node and try creating a JZTREE SOP. E.g JZT_Trunkgen
+
+5) Success! enjoy using JZTrees
+
+
 
 
 
@@ -43,17 +51,17 @@ If you already have a packages folder skip this step.
 
 modelling tools to generate trees and vegetation
 
-JZT-TrunkGen
+JZT-TrunkGen - Generates Trunks
 
-JzT-BranchGen
+JzT-BranchGen - Generates Branches
 
-JZT-LeafGen
+JZT-LeafGen - Generates leaves
 
-JZT-LeafInstancer
+JZT-LeafInstancer - Populates input geometry on to the tree
 
-JZT-DetailGen
+JZT-DetailGen (ALPHA) - Tree Detail Generation (peeling bark, knots) 
 
-JZT-CutterGen
+JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier.
 
 
 # MODIFIERS
@@ -62,7 +70,7 @@ JZT-VOPWIND - Generates procedural wind to be applied to the skeleton of the tre
 
 JZT-WIREPREP - Prepares the Tree Skeleton for a wire simulation
 
-JZT-ANIMCOMBINE - adds missing animation
+JZT-ANIMTRANSFER - Attaches geometry to animation
 
 JZT-ANIMBLEND - Blends different animation together
 
@@ -80,9 +88,6 @@ JZT-WIRESIM - example file of how to setup a wire simulation with the skeleton.
 
 JZT-BULLETSIM - example file of how to setup a deforming bulled simulation.
 
-
-
- 
 
 
 
