@@ -4,7 +4,7 @@
 
 modelling tools to generate trees and vegetation
 
-## JZT-TrunkGen - Generates Trunks
+## JZT-TrunkGen
 
 This node is the base of most JZTree networks. You will use this to begin your trees or vegetation. The node generates attributes the following generators require to create their geometry and skeletons. 
 
@@ -20,14 +20,42 @@ Outputs -
 
 2 - Trunk Skeleton. The second output will output the generated skeleton.
 
-## JZT-BranchGen - Generates Branches
+## JZT-BranchGen
 
 Think of this node as a step in a Lsystem but with more functionality and customizability. You will be stacking the Branches nodes on top of each others to create branches, twigs, roots and other details.
 
+Inputs
 
-JZT-LeafGen - Generates leaves
+1 - Previous Generation Geometry. 
+
+2 - Previous Generation Skeleton.
+
+Outputs
+
+1 - Branch Geometry.
+
+2 - Branch Skeleton.
+
+
+JZT-LeafGen
+
+If you don't have any geometry to use as leaves you can use this node to generate basic leaf geometry. I would recommend using something like mega scans as they supply great leaf textures and pre-cut stencils.
+
+Outputs
+
+1 - Leaf Generation in a line.
+
+2 - Leaf Generation stacked together.
 
 JZT-LeafInstancer - Populates input geometry on to the tree
+
+Inputs
+
+1 - Input Geometry. Uses the input geometry to sample how far away from the skeleton to push the instances.
+
+2 - Input Skeleton. This is what the instances are generated on.
+
+3 - Input 
 
 JZT-DetailGen (ALPHA) - Tree Detail Generation (peeling bark, knots) 
 
