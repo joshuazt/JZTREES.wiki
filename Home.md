@@ -13,7 +13,7 @@ JZTREES requires Houdini 18.5. Any version before 18.5 will not support procedur
 ##  INSTALLATION
 
 Downloading JZTREES
-1) Using gitclone download this repository to chosen locstion on your harddrive or shared network.
+1) Using gitclone download this repository to chosen location on your harddrive or shared network.
 
 2) Download the zip from the repository then unzip the contents of JZTREES onto a chosen location on your hardrive or shared network. E.g. C://
 
@@ -66,19 +66,25 @@ JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier.
 
 # MODIFIERS
 
-JZT-VOPWIND - Generates procedural wind to be applied to the skeleton of the tree
+JZT-SKELETON - Converts the tree splines into a kinefx rig
 
-JZT-WIREPREP - Prepares the Tree Skeleton for a wire simulation
+JZT-VOPWIND - Generates procedural wind on the kinefx skeleton
 
-JZT-ANIMTRANSFER - Attaches geometry to animation
+JZT-GROWTH - Animates the kinefx skeleton to grow
 
-JZT-ANIMBLEND - Blends different animation together
+JZT-WIREPREP - Prepares the kinefx Skeleton for a wire simulation
+
+JZT-WIRETRANSFER - Attaches missing splines and generates transform attributes.
 
 JZT-SKINNING - Applies skeleton animation to geometry and leaves.
 
 JZT-FRACTURING - Fractures geometry and prepares constants for bullet simulation.
 
 ## PRESETS
+
+JZT-Fern - Example file of a Fern
+
+JZT-PalmTree - Example file of a Palmtree
 
 JZT-Birchtree - example file of a Birchtree
 
