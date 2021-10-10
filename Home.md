@@ -49,32 +49,32 @@ _If you already have a packages folder skip this step._
 
 # GENERATORS
 
-modelling tools to generate trees and vegetation
+Modelling tools to generate trees and vegetation
 
 JZT-TrunkGen - Generates Trunks
 
-JzT-BranchGen - Generates Branches
+JzT-BranchGen - Generates Branches / fonds
 
 JZT-LeafGen - Generates leaves
 
 JZT-LeafInstancer - Populates input geometry on to the tree
 
-JZT-DetailGen (ALPHA) - Tree Detail Generation (peeling bark, knots) 
+JZT-DetailGash - Tree Detail Generation for knots / gashes
 
-JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier.
+JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier
 
 
 # MODIFIERS
 
-JZT-SKELETON - Converts the tree splines into a kinefx rig
+JZT-Skeleton - Converts the tree splines into a kinefx rig
 
-JZT-VOPWIND - Generates procedural wind on the kinefx skeleton
+JZT-Wind - Generates procedural wind on the kinefx skeleton
 
-JZT-GROWTH - Animates the kinefx skeleton to grow
+JZT-Growth - Animates the kinefx skeleton to grow
 
-JZT-WIREPREP - Prepares the kinefx Skeleton for a wire simulation
+JZT_WireSkeleton - Prepares the kinefx Skeleton for a wire simulation
 
-JZT-WIRETRANSFER - Attaches missing splines and generates transform attributes.
+JZT_AnimTransfer - Transfers animation (e.g. Wire simulation) back onto the kinefx rig and computes transforms.
 
 JZT-SKINNING - Applies skeleton animation to geometry and leaves.
 
@@ -86,13 +86,13 @@ JZT-Fern - Example file of a Fern
 
 JZT-PalmTree - Example file of a Palmtree
 
-JZT-Birchtree - example file of a Birchtree
+JZT-GumTree - example file of a Birchtree
 
-JZT-Pinetree - example file of a Pinetree
+JZT-ChristmasTree - example file of a Pinetree
 
-JZT-WIRESIM - example file of how to setup a wire simulation with the skeleton.
+JZT-WIRESIM - example file of how to setup a wire simulation with the skeleton. (Part of the GumTree)
 
-JZT-BULLETSIM - example file of how to setup a deforming bulled simulation.
+JZT-BULLETSIM - example file of how to setup a deforming bulled simulation. (Part of the GumTree)
 
 
 
