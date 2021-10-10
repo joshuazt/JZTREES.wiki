@@ -57,7 +57,7 @@ JzT-BranchGen - Generates Branches / fonds
 
 JZT-LeafGen - Generates leaves
 
-JZT-LeafInstancer - Populates input geometry on to the tree
+JZT-LeafInstancer - Instances geometry on to the tree
 
 JZT-DetailGash - Tree Detail Generation for knots / gashes
 
