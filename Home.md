@@ -47,7 +47,7 @@ _If you already have a packages folder skip this step._
 
 ## NODE LIST
 
-# GENERATORS
+## GENERATORS
 
 Modelling tools to generate trees and vegetation
 
@@ -64,7 +64,7 @@ JZT-DetailGash - Tree Detail Generation for knots / gashes
 JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier
 
 
-# MODIFIERS
+## MODIFIERS
 
 JZT-Skeleton - Converts the tree splines into a kinefx rig
 
