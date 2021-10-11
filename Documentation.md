@@ -130,9 +130,17 @@ Outputs
 2) Animated kinefx skeleton
 
 
-JZT-WIREPREP - Prepares the Tree Skeleton for a wire simulation
+JZT-JZT_WireSkeleton 
 
-JZT-ANIMTRANSFER - Attaches geometry to animation
+![](https://media.giphy.com/media/OUzL8EP9BT6kO4mU4A/giphy.gif)
+
+Prepares the Tree Skeleton for a wire simulation
+
+JZT_AnimTransfer
+
+![](https://media.giphy.com/media/NSvvPNOcdEwvWVVV0d/giphy.gif)
+
+Transfers animation (e.g. Wire simulation) back onto the kinefx rig and computes transforms. Also attaches skeleton that may not have been simulated.
 
 JZT-ANIMBLEND - Blends different animation together
 
