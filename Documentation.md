@@ -55,7 +55,11 @@ Outputs
 
 2 - Leaf Generation stacked together.
 
-JZT-LeafInstancer - Populates input geometry on to the tree
+JZT-LeafInstancer 
+
+![](https://media.giphy.com/media/sZ04czSwYG4j0Xuncq/giphy.gif)
+
+Instances input geometry onto the tree
 
 Inputs
 
