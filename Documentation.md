@@ -6,7 +6,7 @@ modelling tools to generate trees and vegetation
 
 ## JZT-TrunkGen
 
-<iframe src="https://giphy.com/embed/RNhWGuWTlXBhZfgE3Z" width="480" height="256" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/RNhWGuWTlXBhZfgE3Z">via GIPHY</a></p>
+![](https://giphy.com/gifs/RNhWGuWTlXBhZfgE3Z)
 
 This node is the base of most JZTree networks. You will use this to begin your trees or vegetation. The node generates attributes the following generators require to create their geometry and skeletons. 
 
