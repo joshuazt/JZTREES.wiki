@@ -10,7 +10,9 @@ modelling tools to generate trees and vegetation
 
 This node is the base of most JZTree networks. You will use this to begin your trees or vegetation. The node generates attributes the following generators require to create their geometry and skeletons. 
 
-> Inputs - 
+***
+
+Inputs - 
 
 1 - Input points. If you wish to generate multiple trees input the points into the first input and set the GEN type to input.  (currently this feature doesn't read the incoming normal direction, this will be coming shortly)
 
