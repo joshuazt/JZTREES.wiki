@@ -20,9 +20,9 @@ Generating multiple objects at once can be slow depending on the number of objec
 
 Outputs -
 
-1 - Trunk Geometry. The first output will output the generated geometry.
+1 - Trunk Geometry
 
-2 - Trunk Skeleton. The second output will output the generated skeleton.
+2 - Trunk Skeleton
 
 ## JZT-BranchGen
 
@@ -32,15 +32,15 @@ Generates Branches/twigs/fonds/roots on trunks or other branches.
 
 Inputs
 
-1 - Previous Generation Geometry. 
+1 - Previous Generation Geometry
 
-2 - Previous Generation Skeleton.
+2 - Previous Generation Skeleton
 
 Outputs
 
-1 - Branch Geometry.
+1 - Branch Geometry
 
-2 - Branch Skeleton.
+2 - Branch Skeleton
 
 
 JZT-LeafGen
@@ -51,9 +51,9 @@ If you don't have any geometry to use as leaves you can use this node to generat
 
 Outputs
 
-1 - Leaf Generation in a line.
+1 - Leaf Generation Preview
 
-2 - Leaf Generation stacked together.
+2 - Leaf Generation Centred
 
 JZT-LeafInstancer 
 
@@ -63,20 +63,72 @@ Instances input geometry onto the tree
 
 Inputs
 
-1 - Input Geometry. Uses the input geometry to sample how far away from the skeleton to push the instances.
+1 - Input Geometry
 
-2 - Input Skeleton. This is what the instances are generated on.
+2 - Input Skeleton
 
-3 - Input 
+3 - Input Leaves
 
-JZT-DetailGen (ALPHA) - Tree Detail Generation (peeling bark, knots) 
+Outputs
 
-JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier.
+1 - Instances Leaves
 
+JZT_DetailGash
+
+![](https://media.giphy.com/media/xntIKsttO0vk5owhEB/giphy.gif)
+
+Tree Gash/Knot Generator
+
+Inputs
+
+1 - Input Geometry
+
+2 - Input Skeleton
+
+Outputs
+
+1 - Output Geometry
+
+2 - Output Previous level Skeleton
+
+JZT-CutterGen 
+
+![](https://media.giphy.com/media/D3FMB990bLjEHbJ8au/giphy.gif)
+
+Generates Cutter Geometry to input into the fracturing modifier
+
+Inputs
+
+1 - Input points to copy cutter to
+
+2 - Custom cutter Geometry
+
+Outputs
+
+1 - Output cutters
 
 ## MODIFIERS
 
-JZT-VOPWIND - Generates procedural wind to be applied to the skeleton of the tree
+JZT-Skeleton
+
+![](https://media.giphy.com/media/4ZHD5wjxvZ6Iiz9Kwq/giphy.gif)
+
+Converts the modelling skeleton into a kinefx rig
+
+JZT-Wind
+
+![](https://media.giphy.com/media/rkH3PTFpfuSUGLB1wi/giphy.gif)
+
+Applies procedural wind to a kinefx skeleton.
+
+Inputs 
+
+1) Kinefx skeleton
+
+Outputs
+
+2) Animated kinefx skeleton
+
 
 JZT-WIREPREP - Prepares the Tree Skeleton for a wire simulation
 
