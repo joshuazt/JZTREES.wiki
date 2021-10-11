@@ -8,15 +8,15 @@ modelling tools to generate trees and vegetation
 
 ![](https://media.giphy.com/media/RNhWGuWTlXBhZfgE3Z/giphy.gif)
 
-This node is the base of most JZTree networks. You will use this to begin your trees or vegetation. The node generates attributes the following generators require to create their geometry and skeletons. 
+Generates a initial trunk for trees/vegetation.
 
 ***
 
 Inputs - 
 
-1 - Input points. If you wish to generate multiple trees input the points into the first input and set the GEN type to input.  (currently this feature doesn't read the incoming normal direction, this will be coming shortly)
+1 - Input points. If you wish to generate multiple trees on specific points, input the points into the first input and set the GEN type to input.
 
-Generating multiple objects at once can be slow depending on the amount of objects and the complexity of each. I recommend generating single assets using JZTrees. If you want variation between assets I recommend using Houdini's PDG networks to create variation then instance those variations in your scenes. 
+Generating multiple objects at once can be slow depending on the number of objects and the complexity of each. I recommend generating single assets using JZTrees. If you want variation between assets I recommend using Houdini's PDG networks to create variation then instance those variations in your scenes. 
 
 Outputs -
 
@@ -25,6 +25,8 @@ Outputs -
 2 - Trunk Skeleton. The second output will output the generated skeleton.
 
 ## JZT-BranchGen
+
+![](https://media.giphy.com/media/UqPFhXwk4kG9lTJJRa/giphy.gif)
 
 Think of this node as a step in a Lsystem but with more functionality and customizability. You will be stacking the Branches nodes on top of each others to create branches, twigs, roots and other details.
 
