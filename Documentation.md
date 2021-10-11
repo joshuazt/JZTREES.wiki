@@ -28,7 +28,7 @@ Outputs -
 
 ![](https://media.giphy.com/media/UqPFhXwk4kG9lTJJRa/giphy.gif)
 
-Think of this node as a step in a Lsystem but with more functionality and customizability. You will be stacking the Branches nodes on top of each others to create branches, twigs, roots and other details.
+Generates Branches/twigs/fonds/roots on trunks or other branches.
 
 Inputs
 
@@ -44,6 +44,8 @@ Outputs
 
 
 JZT-LeafGen
+
+![](https://media.giphy.com/media/zqAElnWwni8DOETtlp/giphy.gif)
 
 If you don't have any geometry to use as leaves you can use this node to generate basic leaf geometry. I would recommend using something like mega scans as they supply great leaf textures and pre-cut stencils.
 
