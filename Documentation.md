@@ -1,6 +1,6 @@
 ## NODE LIST
 
-# GENERATORS
+##  GENERATORS
 
 modelling tools to generate trees and vegetation
 
@@ -62,7 +62,7 @@ JZT-DetailGen (ALPHA) - Tree Detail Generation (peeling bark, knots)
 JZT-CutterGen - Generates Cutter Geometry to input into the fracturing modifier.
 
 
-# MODIFIERS
+## MODIFIERS
 
 JZT-VOPWIND - Generates procedural wind to be applied to the skeleton of the tree
 
