@@ -142,8 +142,12 @@ JZT_AnimTransfer
 
 Transfers animation (e.g. Wire simulation) back onto the kinefx rig and computes transforms. Also attaches skeleton that may not have been simulated.
 
-JZT-ANIMBLEND - Blends different animation together
+(WIP - This node works, but isn't perfect)
 
-JZT-SKINNING - Applies skeleton animation to geometry and leaves.
+JZT-skinning
+
+![](https://media.giphy.com/media/e07aidn2SOWhgJh4ie/giphy.gif)
+
+Applies skeleton animation to geometry and leaves
 
 JZT-FRACTURING - Fractures geometry and prepares constants for bullet simulation.
