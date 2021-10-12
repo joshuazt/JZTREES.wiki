@@ -2,13 +2,13 @@
 
 ##  GENERATORS
 
-modelling tools to generate trees and vegetation
+Modelling tools to generate trees and vegetation
 
 ## JZT-TrunkGen
 
 ![](https://media.giphy.com/media/RNhWGuWTlXBhZfgE3Z/giphy.gif)
 
-Generates a initial trunk for trees/vegetation.
+Generates an initial trunk for trees/vegetation. This Node will be the starting point for any tree or vegetation modelling. 
 
 ***
 
@@ -47,7 +47,7 @@ JZT-LeafGen
 
 ![](https://media.giphy.com/media/zqAElnWwni8DOETtlp/giphy.gif)
 
-If you don't have any geometry to use as leaves you can use this node to generate basic leaf geometry. I would recommend using something like mega scans as they supply great leaf textures and pre-cut stencils.
+If you don't have any geometry to use as leaves you can use this node to generate basic leaf geometry. I would recommend using something like megascans as they supply great leaf textures and pre-cut stencils. When using the leafGen, make sure you plug the right output into any instancer. The left side is to preview the leaves.
 
 Outputs
 
@@ -59,7 +59,7 @@ JZT-LeafInstancer
 
 ![](https://media.giphy.com/media/sZ04czSwYG4j0Xuncq/giphy.gif)
 
-Instances input geometry onto the tree
+Instances input geometry onto the tree. Any leaves you to plug into the Instance must be facing +Z and have the pivot you want to attach to the tree at world 0. The objects do not need to be packed geometry, the instancer takes care of that. Although if your objects are packed, It will still work. 
 
 Inputs
 
@@ -77,7 +77,7 @@ JZT_DetailGash
 
 ![](https://media.giphy.com/media/xntIKsttO0vk5owhEB/giphy.gif)
 
-Tree Gash/Knot Generator
+Tree Gash/Knot Generator. This node is a details generator, It will generate bumps, knots and gashes on trunks/ branches. I will be adding more detail generators over time, the next one will be peeling bark.
 
 Inputs
 
@@ -95,7 +95,7 @@ JZT-CutterGen
 
 ![](https://media.giphy.com/media/D3FMB990bLjEHbJ8au/giphy.gif)
 
-Generates Cutter Geometry to input into the fracturing modifier
+Generates Cutter Geometry to input into the fracturing modifier. This is a simple node, you plug in points you want to use as booleans to cut up the tree. This node will work with any boolean operation, not just JZTrees. You can plug in custom geometry to the second input to use as cutting geometry. 
 
 Inputs
 
@@ -113,13 +113,13 @@ JZT-Skeleton
 
 ![](https://media.giphy.com/media/4ZHD5wjxvZ6Iiz9Kwq/giphy.gif)
 
-Converts the modelling skeleton into a kinefx rig
+Converts the modelling skeleton into a kinefx rig. THIS ONE WAS A PAIN, many sleepless nights getting this to work. You plug in a JZTree skeleton into this node, it then intersects and fuses all overlapping branches together and converts it into a kinefx skeleton to use with kinefx modifiers. 
 
 JZT-Wind
 
 ![](https://media.giphy.com/media/rkH3PTFpfuSUGLB1wi/giphy.gif)
 
-Applies procedural wind to a kinefx skeleton.
+Applies procedural wind to a kinefx skeleton. Create a group on the skeleton to specify why is the root for the best results. 
 
 Inputs 
 
@@ -128,6 +128,12 @@ Inputs
 Outputs
 
 2) Animated kinefx skeleton
+
+JZT_Growth
+
+Animates a kinefx
+
+
 
 
 JZT-JZT_WireSkeleton 
