@@ -168,4 +168,22 @@ Applies skeleton animation to geometry and leaves
 
 ## JZT-FRACTURING 
 
-Fractures geometry and prepares constants for bullet simulation.
+![](https://media.giphy.com/media/3M1LW7dsIxnyxnRFtO/giphy.gif)
+
+Fractures geometry and prepares constants for a bullet simulation.
+
+Inputs
+
+1 - Input Geometry
+
+2 - Input Modelling Geometry (It prefers the raw skeleton from the modelling nodes, not kinefx skeletons)
+
+3 - Input Cutter objects
+
+Outputs
+
+1 - Output Fractured Geometry
+
+2 - Output Constraint Geometry
+
+3 - Exploded view of Geometry
