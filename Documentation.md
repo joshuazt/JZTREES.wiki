@@ -1,6 +1,4 @@
-# NODE LIST
-
-##  GENERATORS
+#  GENERATORS
 
 Modelling tools to generate trees and vegetation
 
@@ -107,7 +105,7 @@ Outputs
 
 1 - Output cutters
 
-### MODIFIERS
+# MODIFIERS
 
 ## JZT-Skeleton
 
