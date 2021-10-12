@@ -121,24 +121,36 @@ Applies procedural wind to a kinefx skeleton. Create a group on the skeleton to 
 
 Inputs 
 
-1) Kinefx skeleton
+1 - Kinefx skeleton
 
 Outputs
 
-2) Animated kinefx skeleton
+1 - Animated Kinefx skeleton
 
 ## JZT_Growth
 
-Animates a kinefx
+![](https://media.giphy.com/media/m9eU6CvA45HpfZtrnc/giphy.gif)
 
+Animates a kinefx skeleton to grow.
 
+Inputs
+
+1 - Kinefx skeleton
+
+Outputs
+
+1 - Animated Kinefx skeleton
 
 
 ## JZT-JZT_WireSkeleton 
 
 ![](https://media.giphy.com/media/OUzL8EP9BT6kO4mU4A/giphy.gif)
 
-Prepares the Tree Skeleton for a wire simulation
+Prepares the Tree Skeleton for a wire simulation. Generates a 'width attribute' and a 'pintoanimation' attribute to use in WireSimulations. See the example file and tutorial to more.
+
+Inputs
+
+1 - 
 
 JZT_AnimTransfer
 
@@ -154,4 +166,6 @@ Transfers animation (e.g. Wire simulation) back onto the kinefx rig and computes
 
 Applies skeleton animation to geometry and leaves
 
-## JZT-FRACTURING - Fractures geometry and prepares constants for bullet simulation.
+## JZT-FRACTURING 
+
+Fractures geometry and prepares constants for bullet simulation.
