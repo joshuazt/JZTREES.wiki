@@ -43,7 +43,7 @@ Outputs
 2 - Branch Skeleton
 
 
-JZT-LeafGen
+## JZT-LeafGen
 
 ![](https://media.giphy.com/media/zqAElnWwni8DOETtlp/giphy.gif)
 
@@ -55,7 +55,7 @@ Outputs
 
 2 - Leaf Generation Centred
 
-JZT-LeafInstancer 
+## JZT-LeafInstancer 
 
 ![](https://media.giphy.com/media/sZ04czSwYG4j0Xuncq/giphy.gif)
 
@@ -73,7 +73,7 @@ Outputs
 
 1 - Instances Leaves
 
-JZT_DetailGash
+## JZT_DetailGash
 
 ![](https://media.giphy.com/media/xntIKsttO0vk5owhEB/giphy.gif)
 
@@ -91,7 +91,7 @@ Outputs
 
 2 - Output Previous level Skeleton
 
-JZT-CutterGen 
+## JZT-CutterGen 
 
 ![](https://media.giphy.com/media/D3FMB990bLjEHbJ8au/giphy.gif)
 
@@ -107,15 +107,15 @@ Outputs
 
 1 - Output cutters
 
-## MODIFIERS
+### MODIFIERS
 
-JZT-Skeleton
+## JZT-Skeleton
 
 ![](https://media.giphy.com/media/4ZHD5wjxvZ6Iiz9Kwq/giphy.gif)
 
 Converts the modelling skeleton into a kinefx rig. THIS ONE WAS A PAIN, many sleepless nights getting this to work. You plug in a JZTree skeleton into this node, it then intersects and fuses all overlapping branches together and converts it into a kinefx skeleton to use with kinefx modifiers. 
 
-JZT-Wind
+## JZT-Wind
 
 ![](https://media.giphy.com/media/rkH3PTFpfuSUGLB1wi/giphy.gif)
 
@@ -129,14 +129,14 @@ Outputs
 
 2) Animated kinefx skeleton
 
-JZT_Growth
+## JZT_Growth
 
 Animates a kinefx
 
 
 
 
-JZT-JZT_WireSkeleton 
+## JZT-JZT_WireSkeleton 
 
 ![](https://media.giphy.com/media/OUzL8EP9BT6kO4mU4A/giphy.gif)
 
@@ -150,10 +150,10 @@ Transfers animation (e.g. Wire simulation) back onto the kinefx rig and computes
 
 (WIP - This node works, but isn't perfect)
 
-JZT-skinning
+## JZT-skinning
 
 ![](https://media.giphy.com/media/e07aidn2SOWhgJh4ie/giphy.gif)
 
 Applies skeleton animation to geometry and leaves
 
-JZT-FRACTURING - Fractures geometry and prepares constants for bullet simulation.
+## JZT-FRACTURING - Fractures geometry and prepares constants for bullet simulation.
