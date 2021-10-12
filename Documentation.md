@@ -187,3 +187,29 @@ Outputs
 2 - Output Constraint Geometry
 
 3 - Exploded view of Geometry
+
+# Shading And Attributes
+
+## Shading
+
+JZTrees generated a number of attributes that are useful for shading.
+
+Float @height - A gradient that goes up the height of the tree from the trunk
+
+Float @length - A gradient along the length of each branch/trunk (basically @curveu)
+
+Float @ShadID01 and @ShadID02 - A Random float attribute that is present on all geometry and instances generated that can be used for variation.
+
+## Generic Attributes
+
+Integer @ID - This attribute is present on every branch and trunk. similar to the a s@name attribute, this is used to determine each different piece.
+
+Integer @PID - This is used to determine which branch or trunk was used to as a parent for the next.
+
+Integer @hierarchy - This attribute is used to determine what level of the tree the gemortry is I.E trunk == 0 --> branches == 1 --> branches ==2
+
+Float @smooth - If you use the boolean operators in the branch generators, these attributes shows where smoothing has been used.
+
+Integer @TreeID - If we are generating multiple trees at once, you can use this attribute to label each tree. 
+
+
