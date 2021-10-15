@@ -10,6 +10,10 @@ Apprentice or Indie. (no FX at this time).
 
 JZTREES requires Houdini 18.5. Any version before 18.5 will not support procedural wind.
 
+## Tutorials
+
+https://www.youtube.com/playlist?list=PLLfO9nS_ZL5tQbksSiHLQe1kC_BZDKYzm
+
 ##  INSTALLATION
 
 Downloading JZTREES
