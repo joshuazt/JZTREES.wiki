@@ -21,7 +21,7 @@ NOTE: It is not reccomended to put JZTREES in your home houdini folder.
 
 Installing JZTrees
 
-CLICK HERE for a video tutorial on how to install JZTrees
+https://www.youtube.com/watch?v=aPHrA2YlDMw for a video tutorial on how to install JZTrees
 
 or read the instructions below:
 
